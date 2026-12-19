@@ -1,0 +1,11 @@
+# 簽名匙、密碼、編譯產物、密碼庫檔案永遠唔入 GitHub
+*.keystore
+*.jks
+keystore.properties
+local.properties
+*.apk
+*.aab
+password-vault.json
+node_modules/
+android/app/build/
+android/build/
